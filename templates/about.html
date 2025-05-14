@@ -1,0 +1,85 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section text-center fadeIn">
+    <div class="container py-5">
+        <h1 class="display-4 mb-3">Python Project Showcase</h1>
+        <p class="lead">Welcome to my personal showcase of Python projects. Explore work that highlights my experience with Python development, from web apps to automation.</p>
+    </div>
+</section>
+
+<!-- Main Content -->
+<div class="container py-5 fadeIn">
+    <div class="row">
+        <!-- About This Showcase Card -->
+        <div class="col-md-6 mb-4">
+            <div class="card h-100 shadow-sm project-card">
+                <div class="card-body">
+                    <h3 class="card-title mb-3">About This Showcase</h3>
+                    <p>This portfolio website highlights my journey as a Python developer and showcases various projects I've built using Python and its powerful frameworks and libraries.</p>
+                    <p>Each featured project demonstrates different aspects of my technical abilities, from web development with Django to data analysis, automation, and more.</p>
+                    <p>Browse through my projects to see practical implementations of Python solutions for real-world problems.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Profile Image & Bio -->
+        <div class="col-md-6 mb-4 d-flex align-items-center justify-content-center">
+            <div class="text-center">
+                <img src="{% static 'images/profile-pic.jpg' %}" alt="Developer Profile" class="about-image mb-4">
+                <h4 class="mb-2">Python Developer</h4>
+                <p class="text-muted">Passionate about creating elegant solutions with Python</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Technical Focus Areas -->
+    <div class="card shadow-sm fadeIn">
+        <div class="card-body">
+            <h3 class="card-title mb-4 text-center">Technical Focus Areas</h3>
+            <div class="row">
+                <div class="col-md-3 col-6 mb-4 text-center">
+                    <div class="p-3 bg-light rounded">
+                        <i class="fas fa-code fa-2x text-primary mb-3"></i>
+                        <h5>Django</h5>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-4 text-center">
+                    <div class="p-3 bg-light rounded">
+                        <i class="fas fa-database fa-2x text-primary mb-3"></i>
+                        <h5>Data Science</h5>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-4 text-center">
+                    <div class="p-3 bg-light rounded">
+                        <i class="fas fa-robot fa-2x text-primary mb-3"></i>
+                        <h5>Automation</h5>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-4 text-center">
+                    <div class="p-3 bg-light rounded">
+                        <i class="fas fa-cogs fa-2x text-primary mb-3"></i>
+                        <h5>API Development</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <div class="contact-section mt-5 p-4 fadeIn">
+        <h3>Contact Me</h3>
+        <p>Interested in discussing a project or have questions about my work? Feel free to reach out!</p>
+        <div class="d-flex flex-wrap gap-3 mt-3">
+            <a href="mailto:pythonprojectstc@gmail.com" class="btn btn-primary">
+                <i class="fas fa-envelope me-2"></i>Email Me
+            </a>
+            <a href="https://github.com/T-Cav11" class="btn btn-outline-dark" target="_blank">
+                <i class="fab fa-github me-2"></i>GitHub
+            </a>
+        </div>
+    </div>
+</div>
+{% endblock %}

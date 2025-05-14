@@ -1,0 +1,48 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section text-center fadeIn">
+    <div class="container py-5">
+        <h1 class="display-4 mb-3">Welcome to My Project Showcase</h1>
+        <p class="lead">Explore a collection of Python projects built using Django, automation tools, and more. Each project reflects a unique challenge and creative solution.</p>
+    </div>
+</section>
+
+<!-- Project List -->
+<div class="container py-5 fadeIn">
+    <div class="row filter-buttons justify-content-center">
+        <button class="btn btn-outline-primary filter-btn me-2">All</button>
+        <button class="btn btn-outline-secondary filter-btn me-2">Web</button>
+        <button class="btn btn-outline-success filter-btn">Automation</button>
+    </div>
+
+    <div class="row">
+        {% for project in projects %}
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm project-card">
+             <div class="featured-image-container">
+                {% if project.featured_image %}
+                    <img src="{{ project.featured_image.url }}" alt="{{ project.title }}" class="img-fluid project-image">
+                {% else %}
+                    <img src="{% static 'images/Stock_monitoring.jpg' %}" alt="Default Image" class="img-fluid project-image">
+                {% endif %}
+            </div>
+                <div class="card-body d-flex flex-column justify-content-between">
+                    <div class="card-text-group">
+                        <h5 class="card-title ">{{ project.title }}</h5>
+                        <p class="card-text">{{ project.short_description|truncatewords:25 }}</p>
+                    </div>
+                    <a href="{% url 'project_detail' project.slug %}" class="btn btn-sm btn-outline-primary mt-2">View Details</a>
+                </div>
+            </div>
+        </div>
+        {% empty %}
+        <div class="col-12 text-center">
+            <p class="text-muted">No projects added yet. Check back soon!</p>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}
