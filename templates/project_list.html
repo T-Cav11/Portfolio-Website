@@ -6,17 +6,14 @@
 <section class="hero-section text-center fadeIn">
     <div class="container py-5">
         <h1 class="display-4 mb-3">Welcome to My Project Showcase</h1>
-        <p class="lead">Explore a collection of Python projects built using Django, automation tools, and more. Each project reflects a unique challenge and creative solution.</p>
+        <p class="lead">
+            Explore a collection of Python projects built using Django, automation tools, and more. Each project reflects a unique challenge and creative solution, ranging from dynamic web applications and GUI-based tools to data science workflows, interactive data visualizations, and API integrations. Whether it's automating repetitive tasks, building responsive user interfaces, or analyzing and presenting complex datasets, this portfolio showcases a wide variety of skills across software development and data engineering.
+        </p>
     </div>
 </section>
 
 <!-- Project List -->
 <div class="container py-5 fadeIn">
-    <div class="row filter-buttons justify-content-center">
-        <button class="btn btn-outline-primary filter-btn me-2">All</button>
-        <button class="btn btn-outline-secondary filter-btn me-2">Web</button>
-        <button class="btn btn-outline-success filter-btn">Automation</button>
-    </div>
 
     <div class="row">
         {% for project in projects %}
